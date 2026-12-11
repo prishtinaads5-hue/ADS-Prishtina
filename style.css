@@ -260,3 +260,11 @@ body {
 .toast.show {
     bottom: 30px;
 }
+.logo {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 20px;
+}
